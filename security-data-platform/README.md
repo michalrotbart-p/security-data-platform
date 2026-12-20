@@ -51,12 +51,22 @@ differ, or to flag suspicious accounts.
 8. Backfill, CLI, README
 
 ## Design decisions
-_(fill in as you go)_
+- Emails are trimmed and lowercased before storage and joins.
+- Unknown/missing booleans are stored as SQL `NULL`; `true/1/yes` and `false/0/no` are normalized.
+- Timestamps are parsed into ISO or date strings. Identity updates are ordered by `updated_at`; equal and older timestamps do not replace newer data.
+- Cloud and HR tables use exact-key plus field comparison because their exports do not provide a general update timestamp.
+- Backfills filter identity `updated_at`, cloud `last_login`, and HR `termination_date` by inclusive ISO date bounds. Missing dates are skipped.
+- `mfa_enabled = NULL` is treated as unknown and included with disabled MFA in the admin risk query.
+- Admin blast-radius scoring: no HR owner = 4 points, terminated HR status = 2, and MFA disabled/unknown = 1. Higher scores are shown first.
+- Ghost accounts are tenants with no HR owner and no login in the current 90-day window. Missing and `never` logins are treated as inactive/unknown.
+- Quarantine is deduplicated by tenant, source, raw payload, and reason.
 
 ## Discussion
-- How does this change at 1B events/day? (Spark, partitioning, file formats, ClickHouse)
-- Orchestration (Dagster/Airflow): what runs when, what do you monitor and alert on?
-- Backups, recovery, access control, and per-customer isolation in production?
+- At 1B events/day, use immutable object storage for raw exports, partitioned columnar files (Parquet), and distributed processing (Spark). Keep tenant and event-date partitions, maintain incremental merge keys, and serve latest state with ClickHouse/Postgres. Separate hot ingestion and bulk backfill workloads.
+- Orchestrate by tenant and source dependencies: validate exports, ingest identity/HR/cloud, refresh entity views, run SQL checks, and publish run results. Monitor read/load/update/quarantine counts, quarantine percentage, latency, freshness, and repeated failures; alert on threshold breaches or stale source exports.
+- Production needs encrypted backups, point-in-time recovery, least-privilege identities, tenant-scoped credentials and policies, immutable audit logs, secrets rotation, network isolation, and tested restoration procedures. For the strongest isolation, separate databases or schemas and never rely only on application filters.
 
 ## Limitations / what I'd do next
-_(fill in)_
+- SQLite is sufficient for this exercise but not concurrent multi-process ingestion or warehouse-scale analytics.
+- The next step would add atomic bulk upserts, source-level file event IDs, resumable checkpoints, dead-letter replay, metrics export, and schema migrations.
+- The optional fuzzy person matching and LLM-based suspicious-account scoring are not implemented.
