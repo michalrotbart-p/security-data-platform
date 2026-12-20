@@ -1,0 +1,36 @@
+account_id,owner_email,role,is_admin,last_login
+AWS-globex-0000,Dana.Katz0@Globex.Com,admin,,2026-11-10 09:00:00
+AWS-globex-0002, ido.peretz2@globex.com ,readonly,true,
+AWS-globex-0003,yoni.levi3@globex.com,readonly,TRUE,2026-11-10 09:00:00
+AWS-globex-0004,NOA.KATZ4@GLOBEX.COM,developer,TRUE,never
+AWS-globex-0005,NOA.KATZ5@GLOBEX.COM,admin,true,2026-11-18
+AWS-globex-0007,Maya.Dayan7@Globex.Com,developer,1,2026-11-10 09:00:00
+AWS-globex-0008,DANA.BAR8@GLOBEX.COM,developer,,2026-11-18
+AWS-globex-0009, ido.katz9@globex.com ,billing,TRUE,
+AWS-globex-0010,ido.azulay10@globex.com,admin,,
+AWS-globex-0011,omer.azulay11@globex.com,admin,,2026-11-18
+AWS-globex-0012,Tamar.Dayan12@Globex.Com,readonly,true,never
+AWS-globex-0013,Yoni.Cohen13@Globex.Com,developer,true,never
+AWS-globex-0014, lior.katz14@globex.com ,billing,false,2026-11-18
+AWS-globex-0016,Shir.Levi16@Globex.Com,developer,0,
+AWS-globex-0017,IDO.KATZ17@GLOBEX.COM,readonly,TRUE,
+AWS-globex-0018,LIOR.LEVI18@GLOBEX.COM,developer,true,never
+AWS-globex-0019,LIOR.MIZRAHI19@GLOBEX.COM,admin,false,2026-11-10 09:00:00
+AWS-globex-0020,Lior.Dayan20@Globex.Com,admin,true,never
+AWS-globex-0022,IDO.COHEN22@GLOBEX.COM,readonly,0,never
+AWS-globex-0023,IDO.PERETZ23@GLOBEX.COM,billing,false,2026-11-18
+AWS-globex-0025,NOA.KATZ25@GLOBEX.COM,billing,TRUE,2026-11-10 09:00:00
+AWS-globex-0027,IDO.AZULAY27@GLOBEX.COM,developer,0,2026-11-10 09:00:00
+AWS-globex-0028, lior.katz28@globex.com ,developer,1,never
+AWS-globex-0029, yoni.katz29@globex.com ,billing,TRUE,2026-11-18
+AWS-globex-0030, ido.levi30@globex.com ,billing,0,never
+AWS-globex-0031,noa.levi31@globex.com,billing,1,2026-11-18
+AWS-globex-0032,Maya.Peretz32@Globex.Com,readonly,1,never
+AWS-globex-0035,noa.azulay35@globex.com,billing,0,2026-11-10 09:00:00
+AWS-globex-0038, ido.dayan38@globex.com ,developer,true,never
+AWS-globex-0039,ELI.PERETZ39@GLOBEX.COM,developer,true,2026-11-10 09:00:00
+AWS-globex-ghost0,ghost0@globex.com,admin,true,2026-09-01
+AWS-globex-ghost1,ghost1@globex.com,admin,true,2026-09-01
+AWS-globex-ghost2,ghost2@globex.com,admin,true,2026-09-01
+AWS-dup,dup@x.com,admin,true,2026-09-01
+AWS-dup,dup@x.com,admin,true,2026-09-01

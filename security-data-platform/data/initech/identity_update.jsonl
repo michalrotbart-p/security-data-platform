@@ -1,0 +1,15 @@
+{"user_id": "U0036", "email": " eli.bar36@initech.com ", "status": "ACTIVE", "mfa_enabled": "no", "updated_at": "2026-11-20T08:00:00Z"}
+{"user_id": "U0037", "email": "dana.cohen37@initech.com", "status": "ACTIVE", "mfa_enabled": true, "updated_at": "2026-11-20T08:00:00Z"}
+{"user_id": "U0026", "email": "Eli.Azulay26@Initech.Com", "status": "ACTIVE", "mfa_enabled": "no", "updated_at": "2026-11-20T08:00:00Z"}
+{"user_id": "U0014", "email": "ELI.DAYAN14@INITECH.COM", "status": "ACTIVE", "mfa_enabled": true, "updated_at": "2026-11-20T08:00:00Z"}
+{"user_id": "U0039", "email": "Noa.Cohen39@Initech.Com", "status": "ACTIVE", "mfa_enabled": false, "updated_at": "2026-11-20T08:00:00Z"}
+{"user_id": "U0011", "email": "Lior.Levi11@Initech.Com", "status": "ACTIVE", "mfa_enabled": true, "updated_at": "2026-11-20T08:00:00Z"}
+{"user_id": "U0007", "email": "Shir.Peretz7@Initech.Com", "status": "ACTIVE", "mfa_enabled": "true", "updated_at": "2026-11-20T08:00:00Z"}
+{"user_id": "U0029", "email": "MAYA.MIZRAHI29@INITECH.COM", "status": "SUSPENDED", "mfa_enabled": true, "updated_at": "2026-11-20T08:00:00Z"}
+{"user_id": "U0027", "email": "ido.katz27@initech.com", "status": "ACTIVE", "mfa_enabled": false, "updated_at": "2026-11-20T08:00:00Z"}
+{"user_id": "U0010", "email": "Ido.Mizrahi10@Initech.Com", "status": "ACTIVE", "mfa_enabled": true, "updated_at": "2026-11-20T08:00:00Z"}
+{"user_id": "U0002", "email": "NOA.PERETZ2@INITECH.COM", "status": "SUSPENDED", "mfa_enabled": true, "updated_at": "2026-10-01T08:00:00Z"}
+{"user_id": "U0016", "email": "tamar.mizrahi16@initech.com", "status": "ACTIVE", "mfa_enabled": null, "updated_at": "2026-10-01T08:00:00Z"}
+{"user_id": "U0034", "email": "Eli.Azulay34@Initech.Com", "status": "ACTIVE", "mfa_enabled": "true", "updated_at": "2026-10-01T08:00:00Z"}
+{"user_id": "U0013", "email": "MAYA.LEVI13@INITECH.COM", "status": "ACTIVE", "mfa_enabled": "no", "updated_at": "2026-10-01T08:00:00Z"}
+{"user_id": "U0010", "email": "Ido.Mizrahi10@Initech.Com", "status": "ACTIVE", "mfa_enabled": "true", "updated_at": "2026-10-01T08:00:00Z"}

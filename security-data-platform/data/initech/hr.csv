@@ -1,0 +1,40 @@
+employee_id,email,department,employment_status,termination_date
+E0000,YONI.MIZRAHI0@INITECH.COM,sales,active,
+E0001,Maya.Katz1@Initech.Com,,active,
+E0002, noa.peretz2@initech.com ,eng,terminated,2026-10-15
+E0003,tamar.katz3@initech.com,finance,terminated,2026-10-15
+E0004,shir.katz4@initech.com,finance,active,
+E0005,Maya.Mizrahi5@Initech.Com,eng,active,
+E0006,Maya.Peretz6@Initech.Com,sales,active,
+E0007,shir.peretz7@initech.com,it,active,
+E0008,dana.peretz8@initech.com,eng,terminated,2026-10-15
+E0009, noa.katz9@initech.com ,eng,active,
+E0010,Ido.Mizrahi10@Initech.Com,,active,
+E0011, lior.levi11@initech.com ,sales,active,
+E0012,dana.azulay12@initech.com,sales,active,
+E0013,MAYA.LEVI13@INITECH.COM,sales,active,
+E0014, eli.dayan14@initech.com ,sales,active,
+E0015, tamar.katz15@initech.com ,,active,
+E0016,Tamar.Mizrahi16@Initech.Com,finance,active,
+E0017,omer.bar17@initech.com,eng,active,
+E0018,SHIR.COHEN18@INITECH.COM,,active,
+E0019,ELI.KATZ19@INITECH.COM,finance,active,
+E0020,shir.azulay20@initech.com,,active,
+E0021,DANA.PERETZ21@INITECH.COM,eng,terminated,2026-10-15
+E0023,TAMAR.COHEN23@INITECH.COM,it,terminated,2026-10-15
+E0024,yoni.cohen24@initech.com,eng,terminated,2026-10-15
+E0026,eli.azulay26@initech.com,eng,active,
+E0027,ido.katz27@initech.com,,active,
+E0028,YONI.AZULAY28@INITECH.COM,,active,
+E0029,maya.mizrahi29@initech.com,finance,terminated,2026-10-15
+E0030,YONI.MIZRAHI30@INITECH.COM,sales,active,
+E0031,omer.mizrahi31@initech.com,eng,active,
+E0032, lior.dayan32@initech.com ,finance,active,
+E0033,dana.cohen33@initech.com,sales,active,
+E0034, eli.azulay34@initech.com ,finance,active,
+E0035, shir.bar35@initech.com ,it,active,
+E0036,eli.bar36@initech.com,it,active,
+E0037,Dana.Cohen37@Initech.Com,it,terminated,2026-10-15
+E0038,dana.dayan38@initech.com,finance,terminated,2026-10-15
+,,,,
+E9999,not-an-email,eng,active,

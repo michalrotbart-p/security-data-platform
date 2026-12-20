@@ -1,0 +1,40 @@
+{"user_id": "U0000", "email": " dana.katz0@globex.com ", "status": "ACTIVE", "mfa_enabled": "no", "updated_at": "2026-11-01T08:00:00Z"}
+{"user_id": "U0001", "email": "eli.bar1@globex.com", "status": "ACTIVE", "mfa_enabled": true, "updated_at": "2026-11-01T08:00:00Z"}
+{"user_id": "U0002", "email": "IDO.PERETZ2@GLOBEX.COM", "status": "ACTIVE", "mfa_enabled": "no", "updated_at": "2026-11-01T08:00:00Z"}
+{"user_id": "U0003", "email": "Yoni.Levi3@Globex.Com", "status": "ACTIVE", "mfa_enabled": true, "updated_at": "2026-11-01T08:00:00Z"}
+{"user_id": "U0004", "email": "Noa.Katz4@Globex.Com", "status": "ACTIVE", "mfa_enabled": null, "updated_at": "2026-11-01T08:00:00Z"}
+{"user_id": "U0005", "email": " noa.katz5@globex.com ", "status": "ACTIVE", "mfa_enabled": false, "updated_at": "2026-11-01T08:00:00Z"}
+{"user_id": "U0006", "email": "tamar.peretz6@globex.com", "status": "ACTIVE", "mfa_enabled": true, "updated_at": "2026-11-01T08:00:00Z"}
+{"user_id": "U0007", "email": " maya.dayan7@globex.com ", "status": "ACTIVE", "mfa_enabled": true, "updated_at": "2026-11-01T08:00:00Z"}
+{"user_id": "U0008", "email": "DANA.BAR8@GLOBEX.COM", "status": "ACTIVE", "mfa_enabled": false, "updated_at": "2026-11-01T08:00:00Z"}
+{"user_id": "U0009", "email": " ido.katz9@globex.com ", "status": "ACTIVE", "mfa_enabled": null, "updated_at": "2026-11-01T08:00:00Z"}
+{"user_id": "U0010", "email": "ido.azulay10@globex.com", "status": "ACTIVE", "mfa_enabled": true, "updated_at": "2026-11-01T08:00:00Z"}
+{"user_id": "U0011", "email": "OMER.AZULAY11@GLOBEX.COM", "status": "ACTIVE", "mfa_enabled": "true", "updated_at": "2026-11-01T08:00:00Z"}
+{"user_id": "U0012", "email": "TAMAR.DAYAN12@GLOBEX.COM", "status": "ACTIVE", "mfa_enabled": true, "updated_at": "2026-11-01T08:00:00Z"}
+{"user_id": "U0013", "email": "Yoni.Cohen13@Globex.Com", "status": "ACTIVE", "mfa_enabled": true, "updated_at": "2026-11-01T08:00:00Z"}
+{"user_id": "U0014", "email": "LIOR.KATZ14@GLOBEX.COM", "status": "ACTIVE", "mfa_enabled": null, "updated_at": "2026-11-01T08:00:00Z"}
+{"user_id": "U0015", "email": "Ido.Dayan15@Globex.Com", "status": "ACTIVE", "mfa_enabled": true, "updated_at": "2026-11-01T08:00:00Z"}
+{"user_id": "U0016", "email": "Shir.Levi16@Globex.Com", "status": "ACTIVE", "mfa_enabled": true, "updated_at": "2026-11-01T08:00:00Z"}
+{"user_id": "U0017", "email": "ido.katz17@globex.com", "status": "ACTIVE", "mfa_enabled": true, "updated_at": "2026-11-01T08:00:00Z"}
+{"user_id": "U0018", "email": "lior.levi18@globex.com", "status": "SUSPENDED", "mfa_enabled": true, "updated_at": "2026-11-01T08:00:00Z"}
+{"user_id": "U0019", "email": " lior.mizrahi19@globex.com ", "status": "ACTIVE", "mfa_enabled": "true", "updated_at": "2026-11-01T08:00:00Z"}
+{"user_id": "U0021", "email": " yoni.azulay21@globex.com ", "status": "ACTIVE", "mfa_enabled": true, "updated_at": "2026-11-01T08:00:00Z"}
+{"user_id": "U0022", "email": "ido.cohen22@globex.com", "status": "ACTIVE", "mfa_enabled": true, "updated_at": "2026-11-01T08:00:00Z"}
+{"user_id": "U0023", "email": "ido.peretz23@globex.com", "status": "ACTIVE", "mfa_enabled": false, "updated_at": "2026-11-01T08:00:00Z"}
+{"user_id": "U0024", "email": "Dana.Dayan24@Globex.Com", "status": "ACTIVE", "mfa_enabled": null, "updated_at": "2026-11-01T08:00:00Z"}
+{"user_id": "U0025", "email": " noa.katz25@globex.com ", "status": "ACTIVE", "mfa_enabled": false, "updated_at": "2026-11-01T08:00:00Z"}
+{"user_id": "U0026", "email": "ELI.MIZRAHI26@GLOBEX.COM", "status": "ACTIVE", "mfa_enabled": true, "updated_at": "2026-11-01T08:00:00Z"}
+{"user_id": "U0028", "email": " lior.katz28@globex.com ", "status": "ACTIVE", "mfa_enabled": null, "updated_at": "2026-11-01T08:00:00Z"}
+{"user_id": "U0029", "email": "YONI.KATZ29@GLOBEX.COM", "status": "ACTIVE", "mfa_enabled": "true", "updated_at": "2026-11-01T08:00:00Z"}
+{"user_id": "U0030", "email": " ido.levi30@globex.com ", "status": "ACTIVE", "mfa_enabled": true, "updated_at": "2026-11-01T08:00:00Z"}
+{"user_id": "U0031", "email": "noa.levi31@globex.com", "status": "ACTIVE", "mfa_enabled": "true", "updated_at": "2026-11-01T08:00:00Z"}
+{"user_id": "U0032", "email": "MAYA.PERETZ32@GLOBEX.COM", "status": "ACTIVE", "mfa_enabled": true, "updated_at": "2026-11-01T08:00:00Z"}
+{"user_id": "U0033", "email": "tamar.bar33@globex.com", "status": "ACTIVE", "mfa_enabled": false, "updated_at": "2026-11-01T08:00:00Z"}
+{"user_id": "U0034", "email": " eli.peretz34@globex.com ", "status": "ACTIVE", "mfa_enabled": true, "updated_at": "2026-11-01T08:00:00Z"}
+{"user_id": "U0035", "email": "noa.azulay35@globex.com", "status": "ACTIVE", "mfa_enabled": true, "updated_at": "2026-11-01T08:00:00Z"}
+{"user_id": "U0036", "email": "tamar.peretz36@globex.com", "status": "ACTIVE", "mfa_enabled": true, "updated_at": "2026-11-01T08:00:00Z"}
+{"user_id": "U0037", "email": "Shir.Peretz37@Globex.Com", "status": "ACTIVE", "mfa_enabled": "no", "updated_at": "2026-11-01T08:00:00Z"}
+{"user_id": "U0038", "email": "IDO.DAYAN38@GLOBEX.COM", "status": "ACTIVE", "mfa_enabled": true, "updated_at": "2026-11-01T08:00:00Z"}
+{"user_id": "U0039", "email": "Eli.Peretz39@Globex.Com", "status": "ACTIVE", "mfa_enabled": "true", "updated_at": "2026-11-01T08:00:00Z"}
+{broken json
+{"email": "no-user-id@x.com"}

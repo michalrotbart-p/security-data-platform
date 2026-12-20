@@ -1,0 +1,38 @@
+account_id,owner_email,role,is_admin,last_login
+AWS-acme-0000,tamar.mizrahi0@acme.com,readonly,true,2026-11-18
+AWS-acme-0001,DANA.LEVI1@ACME.COM,readonly,TRUE,
+AWS-acme-0002,OMER.AZULAY2@ACME.COM,admin,1,2026-11-18
+AWS-acme-0003,eli.peretz3@acme.com,admin,true,2026-11-10 09:00:00
+AWS-acme-0005,OMER.DAYAN5@ACME.COM,billing,false,never
+AWS-acme-0007,Shir.Cohen7@Acme.Com,billing,0,never
+AWS-acme-0008, ido.cohen8@acme.com ,readonly,false,
+AWS-acme-0009,DANA.MIZRAHI9@ACME.COM,billing,TRUE,2026-11-10 09:00:00
+AWS-acme-0010,noa.levi10@acme.com,developer,,
+AWS-acme-0011,eli.mizrahi11@acme.com,developer,,never
+AWS-acme-0012, shir.peretz12@acme.com ,readonly,,
+AWS-acme-0014, shir.peretz14@acme.com ,billing,true,
+AWS-acme-0015, eli.dayan15@acme.com ,admin,false,2026-11-10 09:00:00
+AWS-acme-0016, maya.bar16@acme.com ,readonly,TRUE,2026-11-18
+AWS-acme-0018,Yoni.Levi18@Acme.Com,admin,0,2026-11-18
+AWS-acme-0019,eli.bar19@acme.com,developer,TRUE,2026-11-10 09:00:00
+AWS-acme-0021,Omer.Levi21@Acme.Com,developer,TRUE,
+AWS-acme-0022,noa.azulay22@acme.com,readonly,,never
+AWS-acme-0023,Maya.Dayan23@Acme.Com,readonly,TRUE,2026-11-18
+AWS-acme-0025,Tamar.Bar25@Acme.Com,readonly,0,2026-11-10 09:00:00
+AWS-acme-0026,MAYA.LEVI26@ACME.COM,developer,true,2026-11-10 09:00:00
+AWS-acme-0028,omer.cohen28@acme.com,billing,1,2026-11-10 09:00:00
+AWS-acme-0029,LIOR.BAR29@ACME.COM,billing,TRUE,2026-11-10 09:00:00
+AWS-acme-0030,ido.azulay30@acme.com,developer,,2026-11-10 09:00:00
+AWS-acme-0031,Maya.Azulay31@Acme.Com,admin,true,
+AWS-acme-0032,OMER.BAR32@ACME.COM,readonly,,never
+AWS-acme-0033,Lior.Mizrahi33@Acme.Com,developer,1,
+AWS-acme-0034,IDO.DAYAN34@ACME.COM,developer,0,2026-11-18
+AWS-acme-0035, maya.levi35@acme.com ,readonly,true,never
+AWS-acme-0037,ido.katz37@acme.com,readonly,,never
+AWS-acme-0038, tamar.dayan38@acme.com ,billing,1,never
+AWS-acme-0039,NOA.LEVI39@ACME.COM,admin,true,never
+AWS-acme-ghost0,ghost0@acme.com,admin,true,2026-09-01
+AWS-acme-ghost1,ghost1@acme.com,admin,true,2026-09-01
+AWS-acme-ghost2,ghost2@acme.com,admin,true,2026-09-01
+AWS-dup,dup@x.com,admin,true,2026-09-01
+AWS-dup,dup@x.com,admin,true,2026-09-01

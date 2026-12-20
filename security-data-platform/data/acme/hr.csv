@@ -1,0 +1,40 @@
+employee_id,email,department,employment_status,termination_date
+E0000,TAMAR.MIZRAHI0@ACME.COM,eng,active,
+E0001,DANA.LEVI1@ACME.COM,it,active,
+E0002,OMER.AZULAY2@ACME.COM,finance,active,
+E0003, eli.peretz3@acme.com ,sales,terminated,2026-10-15
+E0004,ido.dayan4@acme.com,finance,terminated,2026-10-15
+E0005,Omer.Dayan5@Acme.Com,finance,terminated,2026-10-15
+E0006,shir.levi6@acme.com,finance,active,
+E0007,shir.cohen7@acme.com,sales,active,
+E0009,DANA.MIZRAHI9@ACME.COM,eng,active,
+E0010,noa.levi10@acme.com,eng,active,
+E0012,shir.peretz12@acme.com,it,active,
+E0013,eli.levi13@acme.com,sales,active,
+E0014,SHIR.PERETZ14@ACME.COM,it,active,
+E0015, eli.dayan15@acme.com ,finance,active,
+E0016,Maya.Bar16@Acme.Com,finance,active,
+E0017, yoni.mizrahi17@acme.com ,eng,active,
+E0018, yoni.levi18@acme.com ,it,active,
+E0019,ELI.BAR19@ACME.COM,,active,
+E0021, omer.levi21@acme.com ,sales,active,
+E0022,noa.azulay22@acme.com,,terminated,2026-10-15
+E0023,maya.dayan23@acme.com,it,terminated,2026-10-15
+E0024,OMER.AZULAY24@ACME.COM,it,active,
+E0025, tamar.bar25@acme.com ,sales,active,
+E0026,MAYA.LEVI26@ACME.COM,sales,active,
+E0027,LIOR.BAR27@ACME.COM,sales,active,
+E0028, omer.cohen28@acme.com ,eng,active,
+E0029, lior.bar29@acme.com ,finance,active,
+E0030, ido.azulay30@acme.com ,finance,terminated,2026-10-15
+E0031, maya.azulay31@acme.com ,it,terminated,2026-10-15
+E0032,omer.bar32@acme.com,sales,terminated,2026-10-15
+E0033, lior.mizrahi33@acme.com ,sales,active,
+E0034,ido.dayan34@acme.com,finance,active,
+E0035, maya.levi35@acme.com ,eng,terminated,2026-10-15
+E0036,ido.katz36@acme.com,finance,active,
+E0037,IDO.KATZ37@ACME.COM,finance,active,
+E0038,Tamar.Dayan38@Acme.Com,it,active,
+E0039,Noa.Levi39@Acme.Com,finance,terminated,2026-10-15
+,,,,
+E9999,not-an-email,eng,active,

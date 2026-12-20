@@ -1,0 +1,15 @@
+{"user_id": "U0028", "email": "OMER.COHEN28@ACME.COM", "status": "ACTIVE", "mfa_enabled": true, "updated_at": "2026-11-20T08:00:00Z"}
+{"user_id": "U0001", "email": "dana.levi1@acme.com", "status": "ACTIVE", "mfa_enabled": true, "updated_at": "2026-11-20T08:00:00Z"}
+{"user_id": "U0024", "email": " omer.azulay24@acme.com ", "status": "ACTIVE", "mfa_enabled": true, "updated_at": "2026-11-20T08:00:00Z"}
+{"user_id": "U0021", "email": "OMER.LEVI21@ACME.COM", "status": "ACTIVE", "mfa_enabled": true, "updated_at": "2026-11-20T08:00:00Z"}
+{"user_id": "U0033", "email": "LIOR.MIZRAHI33@ACME.COM", "status": "ACTIVE", "mfa_enabled": null, "updated_at": "2026-11-20T08:00:00Z"}
+{"user_id": "U0018", "email": "Yoni.Levi18@Acme.Com", "status": "ACTIVE", "mfa_enabled": null, "updated_at": "2026-11-20T08:00:00Z"}
+{"user_id": "U0032", "email": " omer.bar32@acme.com ", "status": "ACTIVE", "mfa_enabled": true, "updated_at": "2026-11-20T08:00:00Z"}
+{"user_id": "U0004", "email": "Ido.Dayan4@Acme.Com", "status": "SUSPENDED", "mfa_enabled": true, "updated_at": "2026-11-20T08:00:00Z"}
+{"user_id": "U0007", "email": "shir.cohen7@acme.com", "status": "ACTIVE", "mfa_enabled": true, "updated_at": "2026-11-20T08:00:00Z"}
+{"user_id": "U0029", "email": "lior.bar29@acme.com", "status": "ACTIVE", "mfa_enabled": null, "updated_at": "2026-11-20T08:00:00Z"}
+{"user_id": "U0011", "email": "eli.mizrahi11@acme.com", "status": "ACTIVE", "mfa_enabled": true, "updated_at": "2026-10-01T08:00:00Z"}
+{"user_id": "U0027", "email": "LIOR.BAR27@ACME.COM", "status": "ACTIVE", "mfa_enabled": true, "updated_at": "2026-10-01T08:00:00Z"}
+{"user_id": "U0004", "email": " ido.dayan4@acme.com ", "status": "ACTIVE", "mfa_enabled": false, "updated_at": "2026-10-01T08:00:00Z"}
+{"user_id": "U0017", "email": "yoni.mizrahi17@acme.com", "status": "ACTIVE", "mfa_enabled": true, "updated_at": "2026-10-01T08:00:00Z"}
+{"user_id": "U0001", "email": "Dana.Levi1@Acme.Com", "status": "ACTIVE", "mfa_enabled": true, "updated_at": "2026-10-01T08:00:00Z"}

@@ -1,0 +1,38 @@
+employee_id,email,department,employment_status,termination_date
+E0000,dana.katz0@globex.com,finance,active,
+E0001, eli.bar1@globex.com ,sales,active,
+E0002,IDO.PERETZ2@GLOBEX.COM,eng,active,
+E0003,YONI.LEVI3@GLOBEX.COM,finance,active,
+E0004,Noa.Katz4@Globex.Com,finance,active,
+E0005,noa.katz5@globex.com,sales,active,
+E0007,Maya.Dayan7@Globex.Com,,terminated,2026-10-15
+E0008,dana.bar8@globex.com,finance,active,
+E0009,Ido.Katz9@Globex.Com,finance,active,
+E0010,ido.azulay10@globex.com,sales,active,
+E0011,omer.azulay11@globex.com,finance,terminated,2026-10-15
+E0012,tamar.dayan12@globex.com,eng,terminated,2026-10-15
+E0013,YONI.COHEN13@GLOBEX.COM,,active,
+E0014, lior.katz14@globex.com ,sales,active,
+E0015,Ido.Dayan15@Globex.Com,eng,active,
+E0016, shir.levi16@globex.com ,,active,
+E0017,IDO.KATZ17@GLOBEX.COM,finance,active,
+E0018,lior.levi18@globex.com,eng,terminated,2026-10-15
+E0019,Lior.Mizrahi19@Globex.Com,it,active,
+E0020,LIOR.DAYAN20@GLOBEX.COM,finance,active,
+E0021,YONI.AZULAY21@GLOBEX.COM,eng,active,
+E0022, ido.cohen22@globex.com ,eng,active,
+E0024,Dana.Dayan24@Globex.Com,eng,active,
+E0025,Noa.Katz25@Globex.Com,it,active,
+E0026,eli.mizrahi26@globex.com,it,terminated,2026-10-15
+E0027, ido.azulay27@globex.com ,finance,active,
+E0028, lior.katz28@globex.com ,,active,
+E0030,IDO.LEVI30@GLOBEX.COM,it,terminated,2026-10-15
+E0031,NOA.LEVI31@GLOBEX.COM,sales,active,
+E0032, maya.peretz32@globex.com ,it,active,
+E0033,Tamar.Bar33@Globex.Com,,active,
+E0034,ELI.PERETZ34@GLOBEX.COM,finance,active,
+E0035,noa.azulay35@globex.com,,active,
+E0036,Tamar.Peretz36@Globex.Com,eng,active,
+E0037,SHIR.PERETZ37@GLOBEX.COM,finance,active,
+,,,,
+E9999,not-an-email,eng,active,

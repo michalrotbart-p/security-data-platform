@@ -1,0 +1,41 @@
+{"user_id": "U0000", "email": "yoni.mizrahi0@initech.com", "status": "ACTIVE", "mfa_enabled": true, "updated_at": "2026-11-01T08:00:00Z"}
+{"user_id": "U0001", "email": "maya.katz1@initech.com", "status": "ACTIVE", "mfa_enabled": "true", "updated_at": "2026-11-01T08:00:00Z"}
+{"user_id": "U0002", "email": "noa.peretz2@initech.com", "status": "SUSPENDED", "mfa_enabled": null, "updated_at": "2026-11-01T08:00:00Z"}
+{"user_id": "U0003", "email": "Tamar.Katz3@Initech.Com", "status": "ACTIVE", "mfa_enabled": "true", "updated_at": "2026-11-01T08:00:00Z"}
+{"user_id": "U0004", "email": "shir.katz4@initech.com", "status": "ACTIVE", "mfa_enabled": true, "updated_at": "2026-11-01T08:00:00Z"}
+{"user_id": "U0005", "email": "maya.mizrahi5@initech.com", "status": "ACTIVE", "mfa_enabled": false, "updated_at": "2026-11-01T08:00:00Z"}
+{"user_id": "U0006", "email": "MAYA.PERETZ6@INITECH.COM", "status": "ACTIVE", "mfa_enabled": false, "updated_at": "2026-11-01T08:00:00Z"}
+{"user_id": "U0007", "email": " shir.peretz7@initech.com ", "status": "ACTIVE", "mfa_enabled": "true", "updated_at": "2026-11-01T08:00:00Z"}
+{"user_id": "U0008", "email": " dana.peretz8@initech.com ", "status": "ACTIVE", "mfa_enabled": "no", "updated_at": "2026-11-01T08:00:00Z"}
+{"user_id": "U0009", "email": "NOA.KATZ9@INITECH.COM", "status": "ACTIVE", "mfa_enabled": true, "updated_at": "2026-11-01T08:00:00Z"}
+{"user_id": "U0010", "email": "ido.mizrahi10@initech.com", "status": "ACTIVE", "mfa_enabled": false, "updated_at": "2026-11-01T08:00:00Z"}
+{"user_id": "U0011", "email": "lior.levi11@initech.com", "status": "ACTIVE", "mfa_enabled": "no", "updated_at": "2026-11-01T08:00:00Z"}
+{"user_id": "U0012", "email": "dana.azulay12@initech.com", "status": "ACTIVE", "mfa_enabled": false, "updated_at": "2026-11-01T08:00:00Z"}
+{"user_id": "U0013", "email": "maya.levi13@initech.com", "status": "ACTIVE", "mfa_enabled": false, "updated_at": "2026-11-01T08:00:00Z"}
+{"user_id": "U0014", "email": "eli.dayan14@initech.com", "status": "ACTIVE", "mfa_enabled": true, "updated_at": "2026-11-01T08:00:00Z"}
+{"user_id": "U0015", "email": " tamar.katz15@initech.com ", "status": "ACTIVE", "mfa_enabled": false, "updated_at": "2026-11-01T08:00:00Z"}
+{"user_id": "U0016", "email": "TAMAR.MIZRAHI16@INITECH.COM", "status": "ACTIVE", "mfa_enabled": false, "updated_at": "2026-11-01T08:00:00Z"}
+{"user_id": "U0017", "email": "OMER.BAR17@INITECH.COM", "status": "ACTIVE", "mfa_enabled": false, "updated_at": "2026-11-01T08:00:00Z"}
+{"user_id": "U0018", "email": "shir.cohen18@initech.com", "status": "ACTIVE", "mfa_enabled": true, "updated_at": "2026-11-01T08:00:00Z"}
+{"user_id": "U0019", "email": "ELI.KATZ19@INITECH.COM", "status": "ACTIVE", "mfa_enabled": null, "updated_at": "2026-11-01T08:00:00Z"}
+{"user_id": "U0020", "email": " shir.azulay20@initech.com ", "status": "ACTIVE", "mfa_enabled": true, "updated_at": "2026-11-01T08:00:00Z"}
+{"user_id": "U0021", "email": " dana.peretz21@initech.com ", "status": "SUSPENDED", "mfa_enabled": true, "updated_at": "2026-11-01T08:00:00Z"}
+{"user_id": "U0022", "email": "Shir.Dayan22@Initech.Com", "status": "ACTIVE", "mfa_enabled": "no", "updated_at": "2026-11-01T08:00:00Z"}
+{"user_id": "U0023", "email": "TAMAR.COHEN23@INITECH.COM", "status": "SUSPENDED", "mfa_enabled": true, "updated_at": "2026-11-01T08:00:00Z"}
+{"user_id": "U0024", "email": "YONI.COHEN24@INITECH.COM", "status": "SUSPENDED", "mfa_enabled": true, "updated_at": "2026-11-01T08:00:00Z"}
+{"user_id": "U0025", "email": " dana.azulay25@initech.com ", "status": "ACTIVE", "mfa_enabled": "true", "updated_at": "2026-11-01T08:00:00Z"}
+{"user_id": "U0026", "email": "ELI.AZULAY26@INITECH.COM", "status": "ACTIVE", "mfa_enabled": true, "updated_at": "2026-11-01T08:00:00Z"}
+{"user_id": "U0027", "email": "IDO.KATZ27@INITECH.COM", "status": "ACTIVE", "mfa_enabled": true, "updated_at": "2026-11-01T08:00:00Z"}
+{"user_id": "U0028", "email": "yoni.azulay28@initech.com", "status": "ACTIVE", "mfa_enabled": true, "updated_at": "2026-11-01T08:00:00Z"}
+{"user_id": "U0029", "email": "maya.mizrahi29@initech.com", "status": "ACTIVE", "mfa_enabled": false, "updated_at": "2026-11-01T08:00:00Z"}
+{"user_id": "U0030", "email": "YONI.MIZRAHI30@INITECH.COM", "status": "ACTIVE", "mfa_enabled": null, "updated_at": "2026-11-01T08:00:00Z"}
+{"user_id": "U0031", "email": " omer.mizrahi31@initech.com ", "status": "ACTIVE", "mfa_enabled": false, "updated_at": "2026-11-01T08:00:00Z"}
+{"user_id": "U0032", "email": "lior.dayan32@initech.com", "status": "ACTIVE", "mfa_enabled": "no", "updated_at": "2026-11-01T08:00:00Z"}
+{"user_id": "U0033", "email": " dana.cohen33@initech.com ", "status": "ACTIVE", "mfa_enabled": true, "updated_at": "2026-11-01T08:00:00Z"}
+{"user_id": "U0034", "email": "Eli.Azulay34@Initech.Com", "status": "ACTIVE", "mfa_enabled": true, "updated_at": "2026-11-01T08:00:00Z"}
+{"user_id": "U0036", "email": "Eli.Bar36@Initech.Com", "status": "ACTIVE", "mfa_enabled": "no", "updated_at": "2026-11-01T08:00:00Z"}
+{"user_id": "U0037", "email": " dana.cohen37@initech.com ", "status": "ACTIVE", "mfa_enabled": true, "updated_at": "2026-11-01T08:00:00Z"}
+{"user_id": "U0038", "email": "Dana.Dayan38@Initech.Com", "status": "ACTIVE", "mfa_enabled": "no", "updated_at": "2026-11-01T08:00:00Z"}
+{"user_id": "U0039", "email": "Noa.Cohen39@Initech.Com", "status": "ACTIVE", "mfa_enabled": "no", "updated_at": "2026-11-01T08:00:00Z"}
+{broken json
+{"email": "no-user-id@x.com"}

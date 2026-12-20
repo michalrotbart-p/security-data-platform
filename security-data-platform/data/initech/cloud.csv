@@ -1,0 +1,43 @@
+account_id,owner_email,role,is_admin,last_login
+AWS-initech-0001, maya.katz1@initech.com ,admin,1,never
+AWS-initech-0002,NOA.PERETZ2@INITECH.COM,billing,0,2026-11-10 09:00:00
+AWS-initech-0003, tamar.katz3@initech.com ,developer,TRUE,
+AWS-initech-0004,shir.katz4@initech.com,developer,true,never
+AWS-initech-0005, maya.mizrahi5@initech.com ,admin,true,2026-11-18
+AWS-initech-0006,Maya.Peretz6@Initech.Com,readonly,1,never
+AWS-initech-0007,SHIR.PERETZ7@INITECH.COM,developer,,2026-11-18
+AWS-initech-0008,DANA.PERETZ8@INITECH.COM,readonly,TRUE,never
+AWS-initech-0009, noa.katz9@initech.com ,readonly,1,
+AWS-initech-0010,IDO.MIZRAHI10@INITECH.COM,admin,,never
+AWS-initech-0011,Lior.Levi11@Initech.Com,readonly,1,2026-11-10 09:00:00
+AWS-initech-0012, dana.azulay12@initech.com ,admin,false,
+AWS-initech-0013,Maya.Levi13@Initech.Com,billing,0,2026-11-10 09:00:00
+AWS-initech-0014, eli.dayan14@initech.com ,readonly,TRUE,never
+AWS-initech-0016, tamar.mizrahi16@initech.com ,readonly,0,
+AWS-initech-0017,omer.bar17@initech.com,developer,false,2026-11-10 09:00:00
+AWS-initech-0018, shir.cohen18@initech.com ,developer,0,2026-11-18
+AWS-initech-0019,ELI.KATZ19@INITECH.COM,billing,TRUE,2026-11-18
+AWS-initech-0020,Shir.Azulay20@Initech.Com,readonly,0,2026-11-10 09:00:00
+AWS-initech-0021, dana.peretz21@initech.com ,readonly,1,2026-11-18
+AWS-initech-0022,Shir.Dayan22@Initech.Com,developer,0,2026-11-10 09:00:00
+AWS-initech-0023,TAMAR.COHEN23@INITECH.COM,readonly,1,never
+AWS-initech-0024,Yoni.Cohen24@Initech.Com,billing,false,never
+AWS-initech-0025,DANA.AZULAY25@INITECH.COM,developer,false,
+AWS-initech-0026,Eli.Azulay26@Initech.Com,admin,1,
+AWS-initech-0027,ido.katz27@initech.com,readonly,,
+AWS-initech-0028,yoni.azulay28@initech.com,developer,0,2026-11-10 09:00:00
+AWS-initech-0029, maya.mizrahi29@initech.com ,developer,0,never
+AWS-initech-0030,YONI.MIZRAHI30@INITECH.COM,developer,false,never
+AWS-initech-0031, omer.mizrahi31@initech.com ,developer,,
+AWS-initech-0032,LIOR.DAYAN32@INITECH.COM,admin,1,
+AWS-initech-0033,dana.cohen33@initech.com,admin,TRUE,
+AWS-initech-0034,Eli.Azulay34@Initech.Com,admin,0,
+AWS-initech-0035, shir.bar35@initech.com ,readonly,,never
+AWS-initech-0036, eli.bar36@initech.com ,readonly,TRUE,
+AWS-initech-0038,dana.dayan38@initech.com,developer,1,never
+AWS-initech-0039,noa.cohen39@initech.com,billing,TRUE,2026-11-10 09:00:00
+AWS-initech-ghost0,ghost0@initech.com,admin,true,2026-09-01
+AWS-initech-ghost1,ghost1@initech.com,admin,true,2026-09-01
+AWS-initech-ghost2,ghost2@initech.com,admin,true,2026-09-01
+AWS-dup,dup@x.com,admin,true,2026-09-01
+AWS-dup,dup@x.com,admin,true,2026-09-01
